@@ -3,6 +3,8 @@ This workflow is for chopping the big size tif files into smaller ones. The smal
 
 **Note:- The filename from s3 should not contain special characters like ':' as this filename changes in other formats in s3 events and the process will fail.**
 
+![](https://user-images.githubusercontent.com/32303294/92455970-9d1b8f80-f1c2-11ea-9956-cd69ba6993a0.png)
+
 ## Directory Structure:
 ms_file_chunker/
 * Dockerfile
