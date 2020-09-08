@@ -10,3 +10,5 @@
    1. Inference shapefiles, for each tif file, denoting the bounding box around detected trees.
    1. Combined inference shapefile to cover the bigger area in a single file.
    1. Combine point data shapefiles to cover the bigger area in a single file
+
+![](https://user-images.githubusercontent.com/32303294/92455936-94c35480-f1c2-11ea-8058-b152e2955489.png)
