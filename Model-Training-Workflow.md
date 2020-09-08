@@ -20,3 +20,16 @@
   1. commands.txt having commands to train model locally but it requires path update.
 
 ![](https://user-images.githubusercontent.com/32303294/92456007-a7d62480-f1c2-11ea-9278-0d7e948e3c65.png)
+
+List of available architecture on s3:
+* faster_rcnn_inception_resnet_v2_atrous_coco(batch size -1)
+* faster_rcnn_resnet101_coco_model(batch size -1)
+* ssd_resnet50_fpn_coco_model(batch size-1)
+* ssd_inception_v2_coco_model(batch size - 16)
+* rfcn_resnet101_coco_model(batch size - 1)
+* faster_rcnn_resnet50_coco_model(batch size - 1)
+* faster_rcnn_nas(batch size-1)
+* ssd_mobilenet_v1_coco(batch size -16)
+* ssd_mobilenet_v2_coco(batch size -16)
+* ssd_mobilenet_v1_fpn_coco_model(batch size- 16)
+* faster_rcnn_resnet101_kitti(batch size - 1)
