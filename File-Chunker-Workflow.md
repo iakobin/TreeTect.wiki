@@ -5,14 +5,14 @@ This workflow is for chopping the big size tif files into smaller ones. The smal
 
 ## Directory Structure:
 ms_file_chunker/
-├── Dockerfile
-├── .env
-├── lambda_function.py
-├── requirements.txt
-└── src
-    ├── file_chunker.py
-    ├── file_chunker_wrapper.py
-    └── __init__.py
+> Dockerfile
+> .env
+> lambda_function.py
+> requirements.txt
+> src
+    > file_chunker.py
+    > file_chunker_wrapper.py
+    > __init__.py
 
 ## Environment:
 * Python: 3.6.9
