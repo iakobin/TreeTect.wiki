@@ -3,19 +3,15 @@
 In this wiki you will find different sections on how to install and use the algorithms within TreeTect
 
 ***
-## Steps
+## Algorithms
 
-**[Collect imagery](https://github.com/krakchris/rimbun.io/wiki/)**
+**[File Chunker](https://github.com/krakchris/TreeTect/wiki/File-Chunker-Workflow)**
 
-**[Run inference](https://github.com/krakchris/rimbun.io/wiki/)**
+**[Training Data Generator](https://github.com/krakchris/TreeTect/wiki/Training-Data-Generation-Workflow)**
 
-**[Collect metadata](https://github.com/krakchris/rimbun.io/wiki/)**
+**[Model Trainer](https://github.com/krakchris/TreeTect/wiki/Model-Training-Workflow)**
 
+**[Model Ensembler](https://github.com/krakchris/TreeTect/wiki/Ensemble-Workflow)**
 
-
-**[Retrain model](https://github.com/krakchris/rimbun.io/wiki/)**
-
-
-
-
+**[Data Point Comparison](https://github.com/krakchris/TreeTect/wiki/Data-Point-Comparison-Workflow)**
 
