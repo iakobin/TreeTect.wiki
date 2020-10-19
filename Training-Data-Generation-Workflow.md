@@ -35,7 +35,8 @@ ms_training_data_generation/
 Python: 3.6.9
 OS: Ubuntu
 Required packages: AWS CLI, requirement.txt
-Installation steps:
+
+## Installation steps
 Open a terminal and move to the desired directory in which you want to set up all the things.
 Make sure you have defined python version and AWS CLI setup on your machine.
 Install virtualenv package using pip3: "pip3 install virtualenv"
